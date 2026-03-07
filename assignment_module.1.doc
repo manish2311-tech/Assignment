@@ -1,0 +1,96 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'><head><meta charset='utf-8'><title>Text To Word</title></head><body><p>MODULE 1 &ndash; SDLC</p>
+<p>1. What is Software?</p>
+<p>Software is a collection of programs and instructions that tell a computer how to perform specific tasks. It helps users interact with the computer hardware and perform different operations.</p>
+<p>Examples include operating systems, applications, and web browsers.</p>
+<p>2. What is Software Engineering?</p>
+<p>Software Engineering is the process of designing, developing, testing, and maintaining software using engineering principles. It ensures that software is reliable, efficient, and easy to maintain.</p>
+<p>It focuses on producing high-quality software that meets user requirements.</p>
+<p>3. Explain Types of Software</p>
+<p>Software can be divided into different types:</p>
+<p>A. System Software</p>
+<p>System software controls and manages computer hardware and provides a platform for other software.</p>
+<p>Examples:</p>
+<p>Windows</p>
+<p>Linux</p>
+<p>macOS</p>
+<p>B. Application Software</p>
+<p>Application software is designed for users to perform specific tasks.</p>
+<p>Examples:</p>
+<p>Microsoft Word</p>
+<p>Excel</p>
+<p>Google Chrome</p>
+<p>C. Utility Software</p>
+<p>Utility software helps maintain and improve the performance of a computer system.</p>
+<p>Examples:</p>
+<p>Antivirus software</p>
+<p>Disk cleanup tools</p>
+<p>Backup software</p>
+<p>D. Programming Software</p>
+<p>Programming software provides tools that help programmers develop software programs.</p>
+<p>Examples:</p>
+<p>Compiler</p>
+<p>Interpreter</p>
+<p>Code editors</p>
+<p>4. What is SDLC?</p>
+<p>SDLC stands for Software Development Life Cycle. It is a structured process used to develop software step by step from planning to maintenance.</p>
+<p>It helps developers create high-quality software in an organized manner.</p>
+<p>Phases of SDLC</p>
+<p>A. Requirement Analysis</p>
+<p>In this phase, the requirements of the system are collected from the client or users.</p>
+<p>Example: Features required for an online shopping system.</p>
+<p>B. System Design</p>
+<p>In this phase, the overall structure of the software is designed.</p>
+<p>It includes:</p>
+<p>System architecture</p>
+<p>Database design</p>
+<p>User interface design</p>
+<p>C. Implementation (Coding)</p>
+<p>In this phase, developers write the program code using programming languages like C, Java, or Python.</p>
+<p>D. Testing</p>
+<p>The software is tested to identify and remove errors or bugs.</p>
+<p>Types of testing include:</p>
+<p>Unit testing</p>
+<p>Integration testing</p>
+<p>System testing</p>
+<p>E. Deployment</p>
+<p>After testing, the software is released to users.</p>
+<p>Example: Launching a website or application.</p>
+<p>F. Maintenance</p>
+<p>This phase involves updating the software and fixing bugs after deployment.</p>
+<p>5. What is DFD?</p>
+<p>DFD stands for Data Flow Diagram. It is a graphical representation that shows how data moves through a system.</p>
+<p>Components of DFD</p>
+<p>A. External Entity</p>
+<p>Represents users or outside systems interacting with the system.</p>
+<p>B. Process</p>
+<p>Represents operations performed on data.</p>
+<p>C. Data Flow</p>
+<p>Shows the movement of data between components.</p>
+<p>D. Data Store</p>
+<p>Represents stored data.</p>
+<p>Example: DFD of Flipkart</p>
+<p>A. Customer searches for product</p>
+<p>B. Flipkart system processes the request</p>
+<p>C. System retrieves product information from database</p>
+<p>D. Customer places order</p>
+<p>E. Payment gateway processes payment</p>
+<p>F. Order confirmation is sent to the customer</p>
+<p>6. What is Flowchart?</p>
+<p>A Flowchart is a graphical representation of a process or algorithm using symbols and arrows to show the flow of steps.</p>
+<p>Flowchart for Addition of Two Numbers</p>
+<p>A. Start</p>
+<p>B. Input two numbers (A and B)</p>
+<p>C. Calculate Sum = A + B</p>
+<p>D. Display the Sum</p>
+<p>E. End</p>
+<p>7. What is Use Case Diagram?</p>
+<p>A Use Case Diagram is a UML diagram used to represent the interaction between users and a system. It shows the functions of the system and how users interact with it.</p>
+<p>Use Case Diagram &ndash; Paytm Bill Payment</p>
+<p>Actors: User, Paytm System, Bank</p>
+<p>A. User logs into Paytm account</p>
+<p>B. User selects bill payment option</p>
+<p>C. User enters bill details</p>
+<p>D. User chooses payment method</p>
+<p>E. Paytm system sends request to bank</p>
+<p>F. Bank processes payment</p>
+<p>G. User receives payment confirmation</p></body></html>
