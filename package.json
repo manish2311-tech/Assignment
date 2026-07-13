@@ -1,0 +1,14 @@
+{
+  "name": "oauth-demo",
+  "version": "1.0.0",
+  "description": "Minimal real OAuth 2.0 authorization-code flow demo using Sign in with Google.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "dotenv": "^16.4.5"
+  }
+}

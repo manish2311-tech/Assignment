@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Signed in</title>
+<style>
+  :root {
+    --ink: #12151b;
+    --paper: #f7f6f3;
+    --line: #d9d6cd;
+    --accent: #2b5cff;
+    --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+    --serif: "Source Serif 4", Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    max-width: 460px;
+    width: 100%;
+    border: 1px solid var(--line);
+    background: #fff;
+    padding: 40px;
+    text-align: center;
+  }
+  img.avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 1px solid var(--line);
+  }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .email {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: #8a8d94;
+    margin-bottom: 24px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: var(--ink);
+    color: #fff;
+    text-decoration: none;
+    font-family: var(--mono);
+    font-size: 13px;
+    border: none;
+    cursor: pointer;
+  }
+  .btn:hover { background: var(--accent); }
+  .loading { font-family: var(--mono); font-size: 13px; color: #8a8d94; }
+</style>
+</head>
+<body>
+  <div class="card" id="card">
+    <p class="loading">Checking session…</p>
+  </div>
+
+  <script>
+    async function loadProfile() {
+      const card = document.getElementById("card");
+      try {
+        const res = await fetch("/api/me");
+        if (!res.ok) {
+          card.innerHTML = `
+            <p class="loading">Not signed in.</p>
+            <a class="btn" href="/">Go to sign-in</a>
+          `;
+          return;
+        }
+        const user = await res.json();
+        card.innerHTML = `
+          <img class="avatar" src="${user.picture}" alt="" />
+          <h1>${user.name}</h1>
+          <div class="email">${user.email}</div>
+          <form action="/auth/logout" method="POST">
+            <button class="btn" type="submit">Sign out</button>
+          </form>
+        `;
+      } catch (err) {
+        card.innerHTML = `<p class="loading">Something went wrong.</p>`;
+      }
+    }
+    loadProfile();
+  </script>
+</body>
+</html>

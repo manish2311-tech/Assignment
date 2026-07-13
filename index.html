@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>OAuth Demo — Real Sign-In Flow</title>
+<style>
+  :root {
+    --ink: #12151b;
+    --paper: #f7f6f3;
+    --line: #d9d6cd;
+    --accent: #2b5cff;
+    --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+    --serif: "Source Serif 4", Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    max-width: 460px;
+    width: 100%;
+    border: 1px solid var(--line);
+    background: #fff;
+    padding: 40px;
+  }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 28px;
+    line-height: 1.2;
+    margin: 0 0 12px;
+  }
+  p {
+    font-size: 15px;
+    line-height: 1.55;
+    color: #4a4d55;
+    margin: 0 0 28px;
+  }
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 12px 16px;
+    background: var(--ink);
+    color: #fff;
+    text-decoration: none;
+    font-family: var(--mono);
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  .btn:hover { background: var(--accent); }
+  .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .note {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px dashed var(--line);
+    font-family: var(--mono);
+    font-size: 12px;
+    color: #8a8d94;
+    line-height: 1.6;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="eyebrow">OAuth 2.0 Demo</div>
+    <h1>Sign in, the real way</h1>
+    <p>
+      This button hands you off to Google's own login page. Your password
+      never touches this site. Google redirects back with a one-time code,
+      which the server exchanges — server to server — for an access token.
+      That exchange step is the only place a token is ever created.
+    </p>
+    <a class="btn" href="/auth/login">Sign in with Google →</a>
+    <div class="note">
+      No client secret is exposed here. No token is "generated" client-side.
+      See server.js for the exchange logic.
+    </div>
+  </div>
+</body>
+</html>
